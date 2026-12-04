@@ -17,7 +17,7 @@ Building With: **JavaScript** , **Python**, **HTML/CSS**
 
 Learning Next: **Node.js, System Design, DevOps & Cloud Deployment**
 
-Everyday Tools: Git & GitHub,** VS Code**
+Everyday Tools: Git & GitHub, **VS Code**
 
 ---
 
