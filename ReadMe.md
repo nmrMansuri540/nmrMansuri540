@@ -13,7 +13,7 @@ I'm a first-year **B.Tech student specializing in AI, Data Science & Machine Lea
 ---
 
 ### 🛠️ Tech Stack & Tools
-Building With:** JavaScript**, **Python**, **HTML/CSS**
+Building With: **JavaScript** , **Python**, **HTML/CSS**
 
 Learning Next:** Node.js, System Design, DevOps & Cloud Deployment**
 
