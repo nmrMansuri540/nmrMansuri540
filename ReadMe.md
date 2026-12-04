@@ -1,12 +1,26 @@
-# 💫 About Me:
-I’m currently working on full-stack web development projects and building my portfolio.<br>👯 I’m looking to collaborate on open-source projects, hackathons, and innovative web applications.<br>🤝 I’m looking for help with system design, cloud deployment, and advanced algorithms.<br>🌱 I’m currently learning React, Node.js, and modern DevOps practices.<br>💬 Ask me about JavaScript, Python, frontend development, or UI/UX design.<br>⚡ Fun fact: I love solving coding puzzles over a cup of coffee and exploring new tech tools.<br>Use code with caution.<br>
+# Hi there, I'm Noor Mansuri 👋
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=nmrMansuri540&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=nmrMansuri540&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=nmrMansuri540&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I'm a first-year **B.Tech student specializing in AI, Data Science & Machine Learning** at **ITM Skills University** (based in Mumbai, India). I'm passionate about exploring where **code, data, and security** intersect to build reliable, real-world software.
 
 ---
-[![](https://komarev.com/ghpvc/?username=nmrMansuri540&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🚀 Current Focus & Takeaways
+* 🤖 **AI, Data Science & ML:** Building a strong foundation in data literacy, anomaly detection, and machine learning fundamentals.
+* 💻 **Clean Development:** Translating requirements into maintainable code by mapping edge cases before writing functions.
+* 🔐 **Security-First Mindset:** Learning how early vulnerability detection protects system integrity and user trust.
+* 🏆 **Virtual Experience:** Completed **Deloitte** virtual job simulations (via Forage) across *Technology*, *Data Analytics & Forensic Technology*, and *Cyber Security*.
+
+---
+
+### 🛠️ Tech Stack & Tools
+*(Update or add badges below based on the languages and tools you use)*
+
+![Python](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
+
+---
+
+### 🤝 Connect With Me
+[![LinkedIn](https://shields.io)](https://linkedin.com)
