@@ -13,12 +13,11 @@ I'm a first-year **B.Tech student specializing in AI, Data Science & Machine Lea
 ---
 
 ### 🛠️ Tech Stack & Tools
-*(Update or add badges below based on the languages and tools you use)*
+Building With:** JavaScript**, **Python**, **HTML/CSS**
 
-![Python](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
+Learning Next:** Node.js, System Design, DevOps & Cloud Deployment**
+
+Everyday Tools: Git & GitHub,** VS Code**
 
 ---
 
